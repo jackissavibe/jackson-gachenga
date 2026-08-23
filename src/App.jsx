@@ -824,8 +824,7 @@ export default function App() {
           >
             I'm Jackson Gachenga, a Computer Science graduate from The
             Co-operative University of Kenya. I build reliable, scalable
-            full-stack applications across modern frontend technologies,
-            Python backends, and Java-based systems.
+            full-stack applications across modern frontend technologies,.
           </p>
 
           <div
@@ -860,12 +859,11 @@ export default function App() {
                   I enjoy turning ideas and real-world problems into practical
                   software. My work spans frontend interfaces, backend APIs,
                   databases, and system architecture, giving me an end-to-end
-                  approach to building web products.
+                  approach to building web Applications.
                 </p>
                 <p className="section-intro" style={{ marginBottom: 0 }}>
                   I'm currently open to full-time and remote opportunities where
-                  I can contribute to a strong engineering team, solve meaningful
-                  problems, and continue growing as a software developer.
+                  I can contribute a software developer.
                 </p>
               </div>
 
@@ -939,8 +937,7 @@ export default function App() {
               <div>
                 <h2 className="section-title">Let's work together</h2>
                 <p className="section-intro">
-                  I'm currently open to full-stack developer opportunities,
-                  freelance projects, and interesting collaborations.
+                  I'm currently open to full-stack developer opportunities.
                 </p>
 
                 <div className="contact-list">
@@ -1041,7 +1038,7 @@ export default function App() {
         </section>
 
         <footer className="footer">
-          <p>© 2026 Jackson Gachenga · Built with React · Nairobi, Kenya</p>
+          <p>© 2026 Jackson Gachenga · Nairobi, Kenya</p>
         </footer>
       </main>
     </div>
